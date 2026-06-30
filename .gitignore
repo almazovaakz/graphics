@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Rendered output
+output/*.png
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
